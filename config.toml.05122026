@@ -1,0 +1,65 @@
+# =============================================================================
+# ControlD Hagezi Sync — Configuration
+# =============================================================================
+# Copy this file to config.toml and customize it.
+# DO NOT commit config.toml if it contains your API token.
+# =============================================================================
+
+[settings]
+# Your ControlD API Write Token.
+# Get it from: https://controld.com/dashboard/api
+# You can also leave this empty and use the CONTROLD_API_TOKEN env var.
+api_token = ""
+
+# Uncomment to skip the upstream freshness report at the end of each sync run.
+# This avoids unauthenticated GitHub API calls (60 req/hr limit) — useful for CI.
+# show_freshness = false
+
+# Set to true to preview changes without modifying anything.
+dry_run = false
+
+# Uncomment to override the fallback mirror base URL.
+# Default: https://hagezi-mirror.dnsbunker.org/controld
+# Only needed if you host your own mirror or the default changes.
+# hagezi_mirror_base = "https://hagezi-mirror.dnsbunker.org/controld"
+
+[profiles]
+# Exact names of your ControlD profiles (case-sensitive).
+names = ["Blockers", "Blockers Copy", "Blok-Iklan", "Test-Redirect"]
+
+# =============================================================================
+# FOLDER DEFINITIONS
+# =============================================================================
+# Each line under [folders] maps a friendly name → Hagezi JSON URL.
+# The friendly name is what appears in your ControlD dashboard.
+# =============================================================================
+
+[folders]
+"Badware Hoster"         = "https://raw.githubusercontent.com/hagezi/dns-blocklists/refs/heads/main/controld/badware-hoster-folder.json"
+"Most Abused TLDs"       = "https://raw.githubusercontent.com/hagezi/dns-blocklists/refs/heads/main/controld/spam-tlds-combined-folder.json"
+"Known Issues allow"     = "https://raw.githubusercontent.com/hagezi/dns-blocklists/refs/heads/main/controld/ultimate-known_issues-allow-folder.json"
+
+# =============================================================================
+# PROFILE → FOLDER MAPPINGS
+# =============================================================================
+# For each profile, list which folders (by friendly name) it should receive.
+# Use the exact names from the [folders] section above.
+# =============================================================================
+
+[profile_folders]
+Blockers   = ["Badware Hoster", "Most Abused TLDs", "Known Issues allow"]
+"Blockers Copy"    = [
+  "Badware Hoster",
+  "Most Abused TLDs",
+  "Known Issues allow"
+]
+"Blok-Iklan"    = [
+  "Badware Hoster",
+  "Most Abused TLDs",
+  "Known Issues allow"
+]
+"Test-Redirect"    = [
+  "Badware Hoster",
+  "Most Abused TLDs",
+  "Known Issues allow"
+]
