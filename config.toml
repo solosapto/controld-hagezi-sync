@@ -48,7 +48,7 @@ names = ["Blockers", "Blockers Copy", "Blok-Iklan", "Test-Redirect"]
 
 [profile_folders]
 Blockers   = ["Badware Hoster", "Most Abused TLDs", "Known Issues allow"]
-Blockers Copy    = [
+"Blockers Copy"    = [
   "Badware Hoster",
   "Most Abused TLDs",
   "Known Issues allow"
