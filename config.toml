@@ -53,12 +53,12 @@ Blockers   = ["Badware Hoster", "Most Abused TLDs", "Known Issues allow"]
   "Most Abused TLDs",
   "Known Issues allow"
 ]
-Blok-Iklan = [
+"Blok-Iklan"    = [
   "Badware Hoster",
   "Most Abused TLDs",
   "Known Issues allow"
 ]
-Test-Redirect  = [
+"Test-Redirect"    = [
   "Badware Hoster",
   "Most Abused TLDs",
   "Known Issues allow"
