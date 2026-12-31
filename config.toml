@@ -35,9 +35,12 @@ names = ["Blockers", "Blockers Copy", "Blok-Iklan", "Test-Redirect"]
 # =============================================================================
 
 [folders]
-"Badware Hoster"         = "https://raw.githubusercontent.com/hagezi/dns-blocklists/refs/heads/main/controld/badware-hoster-folder.json"
-"Most Abused TLDs"       = "https://raw.githubusercontent.com/hagezi/dns-blocklists/refs/heads/main/controld/spam-tlds-combined-folder.json"
-"Known Issues allow"     = "https://raw.githubusercontent.com/hagezi/dns-blocklists/refs/heads/main/controld/ultimate-known_issues-allow-folder.json"
+"Badware Hoster"         = "https://hagezi-mirror.dnsbunker.org/controld/badware-hoster-folder.json"
+# "Badware Hoster"         = "https://raw.githubusercontent.com/hagezi/dns-blocklists/refs/heads/main/controld/badware-hoster-folder.json"
+"Most Abused TLDs"       = "https://hagezi-mirror.dnsbunker.org/controld/spam-tlds-combined-folder.json"
+# "Most Abused TLDs"       = "https://raw.githubusercontent.com/hagezi/dns-blocklists/refs/heads/main/controld/spam-tlds-combined-folder.json"
+"Known Issues allow"     = "https://hagezi-mirror.dnsbunker.org/controld/ultimate-known_issues-allow-folder.json"
+# "Known Issues allow"     = "https://raw.githubusercontent.com/hagezi/dns-blocklists/refs/heads/main/controld/ultimate-known_issues-allow-folder.json"
 
 # =============================================================================
 # PROFILE → FOLDER MAPPINGS
